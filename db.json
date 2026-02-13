@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "id": "d613",
+      "first_name": "Surya",
+      "last_name": "Teja",
+      "email": "suryateja3659@gmail.com",
+      "phone_num": "8074267559",
+      "password": "123456",
+      "c_password": "123456"
+    },
+    {
+      "id": "e9a6",
+      "first_name": "teja",
+      "last_name": "phaneendra",
+      "email": "teja@gmail.com",
+      "phone_num": "6525364152",
+      "password": "teja123",
+      "c_password": "teja123"
+    },
+    {
+      "id": "4c61",
+      "first_name": "sai",
+      "last_name": "ram",
+      "email": "sairam@gmail.com",
+      "phone_num": "6598321478",
+      "password": "123456",
+      "c_password": "123456"
+    }
+  ]
+}

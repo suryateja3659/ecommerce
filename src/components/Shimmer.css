@@ -1,0 +1,56 @@
+.shimmer-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.shimmer-card {
+  width: 250px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #f6f7f8;
+}
+
+.shimmer-image {
+  width: 100%;
+  height: 150px;
+  border-radius: 8px;
+  background: linear-gradient(
+    to right,
+    #eeeeee 0%,
+    #dddddd 50%,
+    #eeeeee 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.shimmer-title,
+.shimmer-text {
+  height: 15px;
+  margin-top: 10px;
+  border-radius: 4px;
+  background: linear-gradient(
+    to right,
+    #eeeeee 0%,
+    #dddddd 50%,
+    #eeeeee 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.shimmer-text.small {
+  width: 60%;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}

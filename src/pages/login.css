@@ -1,0 +1,123 @@
+.links {
+    text-decoration: none;
+    color: black;
+}
+
+.links:hover {
+    color: blue;
+}
+
+/* Page Wrapper */
+#login_page {
+    min-height: 90vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+/* Login Container */
+#login_con {
+    border: solid 1px lightgray;
+    width: 100%;
+    max-width: 420px;          /* Responsive width */
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 1px 1px 5px 2px lightgray;
+    background-color: white;
+}
+
+/* Form Layout */
+#login_con form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 12px;
+}
+
+/* Inputs & Button */
+#login_con form input,
+#login_con form button {
+    height: 48px;
+    width: 100%;
+    border-radius: 20px;
+    font-size: 16px;
+    padding: 0 12px;
+}
+
+/* Placeholder */
+#login_con form input::placeholder {
+    font-size: 1rem;
+}
+
+/* Button */
+#login_con form button {
+    background-image: linear-gradient(to left, skyblue, skyblue, green);
+    font-weight: bold;
+    font-size: 1.2rem;
+    border: none;
+    cursor: pointer;
+}
+
+#login_con form button:hover {
+    border: solid 1px black;
+}
+
+/* Logo */
+.logo {
+    height: 60px;
+    max-width: 100%;
+}
+#exist{
+    color: skyblue;
+    text-decoration: underline;
+    cursor: pointer;
+}
+#exist:hover{
+    color: blue;
+}
+/* ================= RESPONSIVE PART ================= */
+
+/* Tablets */
+@media (max-width: 768px) {
+    #login_con {
+        max-width: 90%;
+        padding: 15px;
+    }
+
+    #login_con form input,
+    #login_con form button {
+        height: 45px;
+        font-size: 15px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    #login_con {
+        max-width: 100%;
+        padding: 12px;
+        border-radius: 15px;
+    }
+
+    #login_con form {
+        gap: 10px;
+    }
+
+    #login_con form input,
+    #login_con form button {
+        height: 42px;
+        font-size: 14px;
+    }
+
+    #login_con form button {
+        font-size: 1rem;
+    }
+
+    .logo {
+        height: 50px;
+    }
+}

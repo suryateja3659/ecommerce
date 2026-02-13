@@ -1,0 +1,94 @@
+#register_page {
+    min-height: 92vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+/* Container */
+#register_con {
+    border: solid 1px lightgray;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 1px 1px 5px 2px lightgray;
+    background-color: white;
+}
+
+/* Form Layout */
+#register_con form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Row Groups */
+#name_con,
+#password_con,
+#details_con {
+    display: flex;
+    gap: 12px;
+}
+
+/* Inputs */
+#name_con input,
+#password_con input,
+#details_con input {
+    height: 44px;
+    border-radius: 10px;
+    width: 100%;
+    padding: 0 10px;
+    font-size: 15px;
+}
+
+/* Button */
+#details_con button {
+    height: 44px;
+    width: 120px;
+    border: none;
+    background-image: linear-gradient(to left, skyblue, skyblue, green);
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+    #register_con {
+        max-width: 95%;
+        padding: 15px;
+    }
+
+    #details_con button {
+        width: 100%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+
+    /* Convert rows → columns */
+    #name_con,
+    #password_con,
+    #details_con {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #details_con button {
+        width: 100%;
+    }
+
+    #name_con input,
+    #password_con input,
+    #details_con input {
+        height: 42px;
+        font-size: 14px;
+    }
+}
